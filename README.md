@@ -1,7 +1,7 @@
 # Аукціони спецдозволів на користування надрами в Україні, 2024–2026: база даних
 # Subsoil use permit auctions in Ukraine, 2024–2026: dataset
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729494.svg)](https://doi.org/10.5281/zenodo.24729494) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Автори / Authors:** Iryna Samchuk ([ORCID 0000-0002-8117-6117](https://orcid.org/0000-0002-8117-6117)), Ivan Demydenko ([ORCID 0009-0000-7661-3450](https://orcid.org/0009-0000-7661-3450)), Vladyslav Binkovskyi ([ORCID 0009-0003-3853-4921](https://orcid.org/0009-0003-3853-4921)), Dmytro Shelushyn ([ORCID 0009-0005-6760-8648](https://orcid.org/0009-0005-6760-8648)) — Department of Fundamental and Applied Geology, V. N. Karazin Kharkiv National University, Ukraine.
 
@@ -51,7 +51,9 @@ CSV у кодуванні UTF-8, роздільник – кома, десятк
 
 ### Як цитувати
 
-Див. `CITATION.cff` або кнопку «Cite this repository» на GitHub. Постійний ідентифікатор архівної версії: DOI Zenodo (буде додано після першого випуску).
+Samchuk, I., Demydenko, I., Binkovskyi, V., & Shelushyn, D. (2026). *Subsoil use permit auctions in Ukraine, 2024–2026: dataset* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24729495
+
+Архівна версія 1.0.0: [10.5281/zenodo.24729495](https://doi.org/10.5281/zenodo.24729495); усі версії (завжди найновіша): [10.5281/zenodo.24729494](https://doi.org/10.5281/zenodo.24729494). Див. також `CITATION.cff` або кнопку «Cite this repository» на GitHub.
 
 ### Ліцензія
 
@@ -68,5 +70,7 @@ The dataset covers all auctions for special subsoil use permits announced by the
 **Files.** `data/plots.csv` (one row per plot), `data/rounds.csv` (one row per auction round, linked by `plot_id`), auxiliary tables on winner deprivations, list/contract discrepancies, bids per round and study level, and `data/codebook.csv` with descriptions of all fields. Cell values are in Ukrainian, as in the original sources. CSV files are UTF-8, comma-separated, dates in ISO 8601.
 
 **Key notes.** (1) The outcome is based on actual sale contracts on Prozorro.Sale, not on the official lists of “sold” plots, which record the auction winner even if the winner later loses the right to the permit. (2) Rounds of the same plot are linked through the `previousAuctionId` field of Prozorro.Sale records. (3) The geological study level is an automatic classification from the explanatory note of the auction documentation package (scale 3 / 2 / 1б / 1, empty if the package is unavailable; see `codebook.csv`). (4) Coordinates are plot centroids (mean of corner points, WGS 84) for 308 of 313 plots, suitable for small-scale mapping only. (5) Names and identification codes of buyers are given as published in open official sources.
+
+**How to cite.** Samchuk, I., Demydenko, I., Binkovskyi, V., & Shelushyn, D. (2026). *Subsoil use permit auctions in Ukraine, 2024–2026: dataset* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24729495 (all versions: https://doi.org/10.5281/zenodo.24729494).
 
 **License.** CC BY 4.0. **Contact:** Iryna Samchuk, samchuk@karazin.ua

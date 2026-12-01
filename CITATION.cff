@@ -5,6 +5,15 @@ title: "Subsoil use permit auctions in Ukraine, 2024–2026: dataset"
 version: 1.0.0
 date-released: 2026-12-01
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24729494
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24729494
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24729495
+    description: "Version 1.0.0"
+repository-code: "https://github.com/knopkabest83-blip/subsoil-auctions-ua-2024-2026"
 authors:
   - family-names: Samchuk
     given-names: Iryna
