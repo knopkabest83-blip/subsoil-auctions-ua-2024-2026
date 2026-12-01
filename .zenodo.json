@@ -1,0 +1,16 @@
+{
+  "title": "Subsoil use permit auctions in Ukraine, 2025–2026: dataset",
+  "upload_type": "dataset",
+  "description": "All auctions for special subsoil use permits announced by the State Service of Geology and Subsoil of Ukraine (Derzhgeonadra) in 2025 and in 2026 up to 22 November: 166 plots and 259 auction rounds on Prozorro.Sale, with actual sale contracts, winner deprivations, geological study level, availability of auction documentation, procedure duration, critical raw material status and plot centroid coordinates. Data as of 22.11.2026.",
+  "creators": [
+    {"name": "Samchuk, Iryna", "affiliation": "V. N. Karazin Kharkiv National University", "orcid": "0000-0002-8117-6117"},
+    {"name": "Demydenko, Ivan", "affiliation": "V. N. Karazin Kharkiv National University", "orcid": "0009-0000-7661-3450"},
+    {"name": "Binkovskyi, Vladyslav", "affiliation": "V. N. Karazin Kharkiv National University", "orcid": "0009-0003-3853-4921"},
+    {"name": "Shelushyn, Dmytro", "affiliation": "V. N. Karazin Kharkiv National University", "orcid": "0009-0005-6760-8648"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["subsoil use", "special permit", "electronic auction", "Prozorro.Sale", "mineral resources", "Ukraine"],
+  "language": "ukr",
+  "version": "1.0.0"
+}
