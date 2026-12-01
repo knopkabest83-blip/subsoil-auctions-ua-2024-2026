@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "Subsoil use permit auctions in Ukraine, 2025–2026: dataset"
+title: "Subsoil use permit auctions in Ukraine, 2024–2026: dataset"
 version: 1.0.0
 date-released: 2026-12-01
 license: CC-BY-4.0
@@ -31,7 +31,7 @@ keywords:
   - Ukraine
 abstract: >-
   All auctions for special subsoil use permits announced by the State Service of
-  Geology and Subsoil of Ukraine in 2025 and in 2026 up to 22 November: 166 plots
-  and 259 auction rounds on Prozorro.Sale, with actual sale contracts, winner
+  Geology and Subsoil of Ukraine in 2024, 2025 and in 2026 up to 22 November: 313 plots
+  and 521 auction rounds on Prozorro.Sale, with actual sale contracts, winner
   deprivations, geological study level, availability of auction documentation,
   procedure duration, critical raw material status and plot centroid coordinates.
