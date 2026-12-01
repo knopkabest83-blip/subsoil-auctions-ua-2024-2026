@@ -1,0 +1,114 @@
+file,column,column_uk,description_en,unit
+plots.csv,plot_id,ідентифікатор ділянки,Plot identifier in this dataset (P001–P313),
+plots.csv,year,рік,Year of the auction series,
+plots.csv,auction,аукціон,"Auction number within the year (Roman numeral, as in Derzhgeonadra lists)",
+plots.csv,plot_name,ділянка,Name of the subsoil plot,
+plots.csv,mineral,корисна копалина,Mineral commodity,
+plots.csv,mineral_group,група,Commodity group used in the analysis,
+plots.csv,use_type,вид користування,Type of subsoil use (abbreviated as in official lists; ГВ з ДПР = geological study incl. pilot production),
+plots.csv,oblast,область,Oblast (region),
+plots.csv,raion,район,Raion (district),
+plots.csv,n_rounds,раундів на Prozorro,Number of auction rounds found on Prozorro.Sale,count
+plots.csv,max_bids_per_round,макс. кількість заявок у раунді,Maximum number of bids in any round,count
+plots.csv,first_start_price_uah,"перша стартова ціна, грн",Starting price of the first round,UAH
+plots.csv,outcome,фактичний результат (Prozorro),Actual outcome by Prozorro.Sale contracts as of 22.11.2026,
+plots.csv,outcome_source,джерело результату,Source of the outcome,
+plots.csv,buyer,покупець за договором,Buyer under the sale contract,
+plots.csv,buyer_edrpou,ЄДРПОУ покупця,Buyer identification code (EDRPOU / tax number as published on Prozorro.Sale),
+plots.csv,contract_amount_uah,"сума договору, грн",Contract amount,UAH
+plots.csv,price_increase_pct,"приріст до стартової ціни раунду, %",Contract amount over starting price of the winning round,%
+plots.csv,official_list_price_uah,"ціна в офіційному переліку Держгеонадр, грн",Sale price in the official Derzhgeonadra results list,UAH
+plots.csv,list_contract_discrepancy,розбіжність перелік / договір,Discrepancy between official list and contract,
+plots.csv,n_winners_failed,"переможців, що не уклали договір",Number of auction winners who did not conclude the contract,count
+plots.csv,disqualification_orders,накази про позбавлення права,Derzhgeonadra orders depriving winners of the right to the permit,
+plots.csv,study_level_auto,рівень вивченості (автоматична класифікація),"Geological study level, automatic classification from the explanatory note of the auction documentation package: 3 – reserves approved by State Reserves Commission (DKZ) on the plot; 2 – prognostic/prospective resources estimated; 1б – approved reserves only on adjacent objects; 1 – reserves/resources not estimated; ? – not determined",
+plots.csv,reserve_categories,категорії запасів/ресурсів у записці,Reserve/resource categories mentioned in the explanatory note,
+plots.csv,dkz_protocols,"протоколи ДКЗ (дата, №)","DKZ protocols mentioned (date, number)",
+plots.csv,state_balance,обліковується Держбалансом,Listed in the State Balance of mineral reserves,
+plots.csv,soviet_estimates,згадуються радянські підрахунки (ДКЗ СРСР/ГКЗ),Soviet-era reserve estimates mentioned,
+plots.csv,earliest_work_year,найраніший рік робіт у записці,Earliest year of geological works mentioned in the note,year
+plots.csv,plot_area,площа ділянки,Plot area as stated in the documentation,
+plots.csv,note_quote,цитата із записки,Quotation from the explanatory note supporting the study level,
+plots.csv,ad_package_public,пакет АД у відкритому доступі,Auction documentation package publicly available on Prozorro.Sale,
+plots.csv,ad_package_pages,сторінок у пакеті АД,Pages in the auction documentation package,count
+plots.csv,ad_pdf_size_mb,"розмір PDF, МБ",Size of the package PDF,MB
+plots.csv,explanatory_note_chars,"обсяг пояснювальної записки, знаків",Length of the explanatory note,characters
+plots.csv,n_public_docs,публічних документів у картці лота,Public documents in the lot card,count
+plots.csv,doc_formats,формати документів,Document formats,
+plots.csv,days_publication_to_auction_r1,днів від публікації лота до аукціону (1-й раунд),"Days from lot publication to auction, first round",days
+plots.csv,ad_package_cost_uah,"вартість пакета АД, грн",Cost of the auction documentation package,UAH
+plots.csv,geoinfo_cost_uah,"вартість геоінформації (6 % ціни), грн",Cost of geological information (6 % of price),UAH
+plots.csv,lot_url_r1,картка лота (1-й раунд),"Prozorro.Sale lot card URL, first round",
+plots.csv,ad_package_url,пакет АД (PDF),URL of the auction documentation package (PDF),
+plots.csv,date_published_r1,дата публікації 1-го раунду,Publication date of the first round,date
+plots.csv,date_final_auction,"дата аукціону, що завершився договором",Date of the auction that resulted in a contract,date
+plots.csv,date_contract_signed,дата підписання договору,Contract signing date,date
+plots.csv,date_paid,дата оплати,Payment date,date
+plots.csv,days_publication_to_contract,днів від публікації 1-го раунду до договору,Days from first-round publication to contract,days
+plots.csv,days_auction_to_contract,днів від аукціону до договору,Days from auction to contract,days
+plots.csv,critical_ua_2025,перелік критичних/стратегічних КМУ 2025,Commodity in Ukraine’s 2025 lists of critical/strategic raw materials (Cabinet of Ministers),
+plots.csv,critical_eu_crma,CRMA ЄС (Reg. 2024/1252),"Commodity in EU Critical Raw Materials Act lists (Regulation (EU) 2024/1252, Annexes I–II)",
+plots.csv,critical_note,примітка,Note on critical raw material status,
+plots.csv,lat,широта центроїда (WGS 84),Latitude of plot centroid (mean of corner-point coordinates from the documentation package),"decimal degrees, WGS 84"
+plots.csv,lon,довгота центроїда (WGS 84),Longitude of plot centroid,"decimal degrees, WGS 84"
+plots.csv,n_coord_points,кількість координат для центроїда,Number of coordinate values averaged for the centroid,count
+rounds.csv,auction_id,auctionId,Prozorro.Sale procedure identifier,
+rounds.csv,plot_id,ідентифікатор ділянки,Plot identifier (links to plots.csv),
+rounds.csv,year,рік (наша база),Year of the auction series,
+rounds.csv,auction,аукціон (наша база),Auction number within the year,
+rounds.csv,round,раунд (наша база),"Round: основний (main), повторний (repeated), другий повторний (second repeated)",
+rounds.csv,plot_name,ділянка (наша база),Name of the subsoil plot,
+rounds.csv,procedure_status,статус процедури,Procedure status on Prozorro.Sale,
+rounds.csv,date_published,опубліковано,Publication date,date
+rounds.csv,date_bids_end,кінець прийому пропозицій,End of bid submission,date
+rounds.csv,date_auction,дата аукціону,Auction date,date
+rounds.csv,days_publication_to_auction,днів від публікації до аукціону,Days from publication to auction,days
+rounds.csv,start_price_uah,"стартова ціна, грн",Starting price,UAH
+rounds.csv,guarantee_fee_uah,"гарантійний внесок, грн",Guarantee deposit,UAH
+rounds.csv,min_step_uah,"мін. крок, грн",Minimum bid increment,UAH
+rounds.csv,tender_attempts,спроба (tenderAttempts),Attempt number (tenderAttempts),
+rounds.csv,n_bids,кількість заявок,Number of bids,count
+rounds.csv,n_unique_participants,кількість унікальних учасників,Number of unique participants,count
+rounds.csv,award_statuses,статуси переможців (awards),Statuses of awards,
+rounds.csv,n_awards_unsuccessful,"переможців, що не уклали договір (unsuccessful)",Winners who did not conclude the contract,count
+rounds.csv,winner,переможець,Winner,
+rounds.csv,winner_edrpou,ЄДРПОУ переможця,Winner identification code (as published on Prozorro.Sale),
+rounds.csv,protocol_price_uah,"ціна за протоколом, грн",Price in the auction protocol,UAH
+rounds.csv,contract_status,договір: статус,Contract status,
+rounds.csv,contract_date_signed,договір: дата підписання,Contract signing date,date
+rounds.csv,contract_date_paid,договір: дата оплати,Contract payment date,date
+rounds.csv,contract_amount_uah,"договір: сума, грн",Contract amount,UAH
+rounds.csv,days_auction_to_contract,днів від аукціону до договору,Days from auction to contract,days
+rounds.csv,use_type_classifier,вид користування (класифікатор),Type of subsoil use (Prozorro classifier),
+rounds.csv,permit_term_years,"строк дозволу, років",Permit term,years
+rounds.csv,n_public_docs,кількість публічних документів,Public documents in the lot card,count
+rounds.csv,ad_package_public,пакет АД у відкритому доступі,Auction documentation package publicly available,
+rounds.csv,doc_formats,формати документів,Document formats,
+rounds.csv,url,посилання,Prozorro.Sale lot URL,
+winner_deprivations.csv,order_date,дата наказу,Date of Derzhgeonadra order,date
+winner_deprivations.csv,order_no,№,Order number,
+winner_deprivations.csv,plot_name,ділянка,Plot,
+winner_deprivations.csv,deprived_party,кого позбавлено,Auction winner deprived of the right to the permit,
+winner_deprivations.csv,date_auction,дата аукціону,Auction date,date
+winner_deprivations.csv,ground,підстава (п. 30 Порядку № 993),Ground (para. 30 of Procedure No. 993),
+deprivation_orders_by_year.csv,year,рік,Year,
+deprivation_orders_by_year.csv,n_orders,кількість наказів,"Number of orders ""On deprivation of the right to obtain a special permit"" on geo.gov.ua",count
+list_vs_contract_discrepancies.csv,year,рік,Year,
+list_vs_contract_discrepancies.csv,plot_name,ділянка,Plot,
+list_vs_contract_discrepancies.csv,official_list_winner,переможець в офіційному переліку,Winner in the official Derzhgeonadra results list,
+list_vs_contract_discrepancies.csv,official_list_price_uah,"ціна в переліку, грн",Price in the official list,UAH
+list_vs_contract_discrepancies.csv,actual_buyer,фактичний покупець,Actual buyer under contract,
+list_vs_contract_discrepancies.csv,contract_amount_uah,"сума договору, грн",Contract amount,UAH
+list_vs_contract_discrepancies.csv,discrepancy,розбіжність,Description of discrepancy,
+list_vs_contract_discrepancies.csv,orders,накази,Related deprivation orders,
+bids_per_round.csv,year,рік,Year,
+bids_per_round.csv,n_bids,заявок у раунді,Bids per round,count
+bids_per_round.csv,n_rounds,раундів,Number of rounds,count
+study_level_summary.csv,mineral_group,група,Commodity group,
+study_level_summary.csv,study_level,рівень вивченості,Study level (see plots.study_level_auto),
+study_level_summary.csv,n_plots,ділянок,Plots,count
+study_level_summary.csv,n_sold,продано (за договорами),Sold (by contracts),count
+study_level_summary.csv,share_sold_pct,"частка проданих, %",Share sold,%
+study_level_summary.csv,median_price_increase_pct,"медіанний приріст ціни, %",Median price increase,%
+study_level_summary.csv,mean_max_bids,середня макс. кількість заявок,Mean of maximum bids per plot,count
+study_level_summary.csv,median_rounds,медіана раундів,Median number of rounds,count
